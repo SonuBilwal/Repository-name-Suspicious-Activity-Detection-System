@@ -1,0 +1,23 @@
+# Dataset
+data/raw/
+
+# Training videos
+*.mpg
+
+# Presentations
+docs/presentations/
+
+# Runtime artifacts
+artifacts/uploads/
+artifacts/outputs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Cache
+__pycache__/
+*.pyc
+
+artifacts/legacy_outputs/
+models/Suspicious_Activity_Detection_LRCN_original.h5
