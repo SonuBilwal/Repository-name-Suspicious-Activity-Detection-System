@@ -356,14 +356,14 @@ docs/papers/
 
 ## 👨‍💻 Author
 
-### Kailash Chaudhary
+### Sonu Bilwal
 
 Final Year Project
 
 Pravara Rural Engineering College, Loni
 
 GitHub:
-https://github.com/kailashji24
+https://github.com/SonuBilwal
 
 ## 📄 License
 
